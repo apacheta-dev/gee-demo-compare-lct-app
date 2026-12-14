@@ -1,4 +1,4 @@
-<img width="1489" height="202" alt="logo-apacheta-pislm-wocat-gef" src="https://github.com/user-attachments/assets/769c7fba-9e0f-41bf-b362-1159fc42b53f" />
+<img width="1702" height="169" alt="App_Apacheta_PISLM_GEF" src="https://github.com/user-attachments/assets/a370616b-83ff-44e7-b5d7-de44a295e1bf" />
 
 # Land Cover Maps Comparison Tool - DEMO for Haiti
 
